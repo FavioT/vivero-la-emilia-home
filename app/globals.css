@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Petit+Formal+Script&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Playfair Display', Georgia, serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #F5F1E8;
+}
+
+.font-script {
+  font-family: 'Petit Formal Script', cursive;
+}
+
+/* Animaciones personalizadas */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Estilos para línea de cuidados */
+.care-section {
+  @apply flex items-start gap-4 p-4 bg-white rounded-lg border-l-4 border-brown-700;
+}
+
+.care-emoji {
+  @apply text-2xl flex-shrink-0;
+}
+
+.care-content h3 {
+  @apply font-bold text-gray-800 mb-2;
+}
+
+.care-content p {
+  @apply text-gray-600 text-sm leading-relaxed;
+}
+
+/* Grid responsive */
+.plants-grid {
+  @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6;
+}
+
+/* Efecto hover en tarjetas */
+.card-hover {
+  @apply transition-all duration-300 hover:shadow-xl hover:-translate-y-1;
+}
