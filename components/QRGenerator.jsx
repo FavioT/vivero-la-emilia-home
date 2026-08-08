@@ -1,7 +1,7 @@
 'use client';
 
-import QRCode from 'qrcode.react';
-import { useRef } from 'react';
+import { useRef, useEffect } from 'react';
+import QR from 'qrcode';
 
 export default function QRGenerator({ plantaId, plantaNombre }) {
   const qrRef = useRef();
@@ -10,16 +10,40 @@ export default function QRGenerator({ plantaId, plantaNombre }) {
     ? `${window.location.origin}/planta/${plantaId}`
     : `https://tudominio.com/planta/${plantaId}`;
 
-  const downloadQR = () => {
-    const canvas = qrRef.current?.querySelector('canvas');
-    if (canvas) {
+  const downloadQR = async () => {
+    try {
+      const canvas = await QR.toCanvas(qrRef.current, qrUrl, {
+        width: 220,
+        margin: 1,
+        color: {
+          dark: '#3D2C28',
+          light: '#ffffff'
+        }
+      });
+      
       const image = canvas.toDataURL('image/png');
       const link = document.createElement('a');
       link.href = image;
       link.download = `qr-${plantaNombre.replace(/\s+/g, '-')}.png`;
       link.click();
+    } catch (err) {
+      console.error('Error generating QR:', err);
     }
   };
+
+  // Generate QR on mount
+  useEffect(() => {
+    if (qrRef.current) {
+      QR.toCanvas(qrRef.current, qrUrl, {
+        width: 220,
+        margin: 1,
+        color: {
+          dark: '#3D2C28',
+          light: '#ffffff'
+        }
+      }).catch(err => console.error('Error generating QR:', err));
+    }
+  }, [qrUrl]);
 
   return (
     <div className="flex flex-col items-center gap-6 p-8 bg-cream border border-brown-200">
@@ -27,15 +51,8 @@ export default function QRGenerator({ plantaId, plantaNombre }) {
         Código QR
       </h3>
       
-      <div ref={qrRef} className="p-4 bg-white border border-brown-300">
-        <QRCode
-          value={qrUrl}
-          size={220}
-          level="H"
-          includeMargin={true}
-          fgColor="#3D2C28"
-          bgColor="#ffffff"
-        />
+      <div className="p-4 bg-white border border-brown-300">
+        <canvas ref={qrRef} />
       </div>
 
       <p className="text-sm text-brown-700 text-center leading-relaxed">
