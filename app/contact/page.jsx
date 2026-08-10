@@ -28,7 +28,7 @@ export default function ContactPage() {
           CONTACTO
         </h1>
         <p className="font-script text-3xl text-brown-600">
-          @floreria_creatives
+          @viverolaemilia
         </p>
       </div>
 

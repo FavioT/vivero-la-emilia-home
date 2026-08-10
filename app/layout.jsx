@@ -1,6 +1,7 @@
 import './globals.css';
 import Link from 'next/link';
 import WindowFrame from '../components/WindowFrame';
+import BottomNavbar from '../components/BottomNavbar';
 
 export const metadata = {
   title: 'Vivero La Emilia',
@@ -46,7 +47,7 @@ export default function RootLayout({ children }) {
             </header>
 
             {/* Main Content */}
-            <main className="px-8 py-16 md:px-16 md:py-20">
+            <main className="px-8 py-16 md:px-16 md:py-20 pb-24 md:pb-0">
               {children}
             </main>
 
@@ -59,6 +60,8 @@ export default function RootLayout({ children }) {
             </footer>
           </WindowFrame>
         </div>
+
+        <BottomNavbar />
       </body>
     </html>
   );
