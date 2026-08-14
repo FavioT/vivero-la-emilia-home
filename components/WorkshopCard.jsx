@@ -8,7 +8,7 @@ export default function WorkshopCard({ workshop }) {
   return (
     <div className="bg-cream rounded-lg shadow-md hover:shadow-lg transition-shadow overflow-hidden flex flex-col h-full">
       {/* Imagen */}
-      <div className="relative w-full h-64 bg-brown-100 overflow-hidden">
+      <div className="relative w-full h-64 bg-olive-100 overflow-hidden">
         <img
           src={workshop.imagen}
           alt={workshop.nombre}
@@ -21,19 +21,19 @@ export default function WorkshopCard({ workshop }) {
         {/* Status Badge */}
         {isFinished && (
           <div className="mb-3 inline-block">
-            <span className="inline-block bg-brown-500 text-cream px-3 py-1 text-xs font-semibold tracking-widest uppercase">
+            <span className="inline-block bg-olive-500 text-cream px-3 py-1 text-xs font-semibold tracking-widest uppercase">
               Taller Finalizado
             </span>
           </div>
         )}
 
         {/* Título */}
-        <h3 className="text-2xl font-serif text-brown-800 mb-4">
+        <h3 className="text-2xl font-serif text-olive-800 mb-4">
           {workshop.nombre}
         </h3>
 
         {/* Descripción */}
-        <p className="text-brown-600 text-sm leading-relaxed mb-6 flex-grow">
+        <p className="text-olive-600 text-sm leading-relaxed mb-6 flex-grow">
           {workshop.descripcion}
         </p>
 
@@ -41,12 +41,12 @@ export default function WorkshopCard({ workshop }) {
         {!isFinished ? (
           <Link
             href={workshop.enlace || '#'}
-            className="inline-block border-2 border-brown-500 text-brown-700 px-6 py-2 text-sm font-semibold hover:bg-brown-50 transition-colors text-center"
+            className="inline-block border-2 border-olive-500 text-olive-700 px-6 py-2 text-sm font-semibold hover:bg-olive-50 transition-colors text-center"
           >
             {workshop.cta}
           </Link>
         ) : (
-          <div className="text-brown-600 text-sm italic">
+          <div className="text-olive-600 text-sm italic">
             Este taller ya finalizó
           </div>
         )}
@@ -54,3 +54,4 @@ export default function WorkshopCard({ workshop }) {
     </div>
   );
 }
+

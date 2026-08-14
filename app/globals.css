@@ -43,7 +43,7 @@ body {
 
 /* Estilos para línea de cuidados */
 .care-section {
-  @apply flex items-start gap-4 p-4 bg-white rounded-lg border-l-4 border-brown-700;
+  @apply flex items-start gap-4 p-4 bg-white rounded-lg border-l-4 border-olive-700;
 }
 
 .care-emoji {

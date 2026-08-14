@@ -15,7 +15,7 @@ export default function BottomNavbar() {
   ];
 
   return (
-    <nav className="md:hidden fixed bottom-0 left-0 right-0 bg-brown-800 text-cream border-t-2 border-brown-700 z-50">
+    <nav className="md:hidden fixed bottom-0 left-0 right-0 bg-olive-800 text-cream border-t-2 border-olive-700 z-50">
       <div className="flex justify-around max-w-7xl mx-auto">
         {navItems.map((item) => {
           const isActive = pathname === item.href;
@@ -26,8 +26,8 @@ export default function BottomNavbar() {
               href={item.href}
               className={`flex-1 flex flex-col items-center justify-center py-3 px-2 text-xs tracking-widest transition-colors ${
                 isActive
-                  ? 'bg-brown-700 text-rose-300'
-                  : 'hover:bg-brown-700 text-cream'
+                  ? 'bg-olive-700 text-green-300'
+                  : 'hover:bg-olive-700 text-cream'
               }`}
             >
               <Icon className="w-6 h-6 mb-1" />
@@ -39,3 +39,4 @@ export default function BottomNavbar() {
     </nav>
   );
 }
+

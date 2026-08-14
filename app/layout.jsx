@@ -18,7 +18,7 @@ export default function RootLayout({ children }) {
         <div className="max-w-7xl mx-auto p-4">
           <WindowFrame>
             {/* Header Refined */}
-            <header className="bg-brown-800 text-cream">
+            <header className="bg-olive-800 text-cream">
               <div className="px-8 py-6 flex items-center justify-between">
                 <Link href="/" className="text-xl font-serif tracking-widest hover:opacity-80 leading-tight">
                   VIVERO LA EMILIA
@@ -26,20 +26,20 @@ export default function RootLayout({ children }) {
                 </Link>
 
                 <nav className="hidden md:flex gap-10 text-xs tracking-widest">
-                  <Link href="/" className="hover:text-rose-300 transition-colors">
+                  <Link href="/" className="hover:text-green-300 transition-colors">
                     CATÁLOGO
                   </Link>
-                  <Link href="/about" className="hover:text-rose-300 transition-colors">
+                  <Link href="/about" className="hover:text-green-300 transition-colors">
                     SOBRE MÍ
                   </Link>
-                  <Link href="/talleres" className="hover:text-rose-300 transition-colors">
+                  <Link href="/talleres" className="hover:text-green-300 transition-colors">
                     TALLERES
                   </Link>
                 </nav>
 
                 <Link
                   href="/contact"
-                  className="border border-cream px-6 py-2 text-xs tracking-widest hover:bg-cream hover:text-brown-800 transition-colors"
+                  className="border border-cream px-6 py-2 text-xs tracking-widest hover:bg-cream hover:text-olive-800 transition-colors"
                 >
                   CONTACTO
                 </Link>
@@ -52,7 +52,7 @@ export default function RootLayout({ children }) {
             </main>
 
             {/* Footer */}
-            <footer className="bg-brown-900 text-brown-200 py-10">
+            <footer className="bg-olive-900 text-olive-200 py-10">
               <div className="px-8 text-center">
                 <p className="text-xs tracking-widest">© 2026 VIVERO LA EMILIA. TODOS LOS DERECHOS RESERVADOS.</p>
                 <p className="text-xs mt-2 opacity-70">Realizado por Favio Tschanz Bazan</p>

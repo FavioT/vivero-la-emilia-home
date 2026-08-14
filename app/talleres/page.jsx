@@ -35,10 +35,10 @@ export default function TalleresPage() {
     <div className="space-y-16">
       {/* Title Section */}
       <div className="text-center">
-        <h1 className="text-5xl md:text-6xl font-serif text-brown-800 mb-4">
+        <h1 className="text-5xl md:text-6xl font-serif text-olive-800 mb-4">
           NUESTROS TALLERES
         </h1>
-        <p className="font-script text-3xl md:text-4xl text-brown-600">Espacios de Creatividad</p>
+        <p className="font-script text-3xl md:text-4xl text-olive-600">Espacios de Creatividad</p>
       </div>
 
       {/* Talleres Grid */}
@@ -51,7 +51,7 @@ export default function TalleresPage() {
       </section>
 
       {/* Info Section */}
-      <section className="bg-brown-800 text-cream py-16 px-6">
+      <section className="bg-olive-800 text-cream py-16 px-6">
         <div className="max-w-4xl mx-auto space-y-6">
           <h2 className="text-4xl font-serif">¿Por qué asistir a nuestros talleres?</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
@@ -86,16 +86,16 @@ export default function TalleresPage() {
       {/* CTA Section */}
       <section className="max-w-4xl mx-auto px-6 py-16 text-center space-y-8">
         <div>
-          <h2 className="text-4xl font-serif text-brown-800 mb-4">
+          <h2 className="text-4xl font-serif text-olive-800 mb-4">
             ¿Próximos talleres?
           </h2>
-          <p className="text-brown-600 text-lg">
+          <p className="text-olive-600 text-lg">
             Mantente atento a nuestras próximas actividades. Nos encantaría tenerte en nuestros espacios.
           </p>
         </div>
         <a
           href="/contact"
-          className="inline-block bg-brown-800 text-cream px-8 py-3 tracking-widest text-sm font-semibold hover:bg-brown-700 transition-colors"
+          className="inline-block bg-olive-800 text-cream px-8 py-3 tracking-widest text-sm font-semibold hover:bg-olive-700 transition-colors"
         >
           CONTACTAR PARA MÁS INFO
         </a>
@@ -103,3 +103,4 @@ export default function TalleresPage() {
     </div>
   );
 }
+

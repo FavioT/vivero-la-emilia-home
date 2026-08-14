@@ -20,17 +20,17 @@ export default function ServicesPage() {
     <div className="space-y-20">
       {/* Title */}
       <div className="text-center">
-        <h1 className="text-5xl md:text-6xl font-serif text-brown-800">
+        <h1 className="text-5xl md:text-6xl font-serif text-olive-800">
           SERVICIOS
         </h1>
       </div>
 
       {/* Services Grid con divisor central */}
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-0 md:divide-x-2 md:divide-brown-300">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-0 md:divide-x-2 md:divide-olive-300">
         {services.map((service, i) => (
           <div key={i} className="space-y-6 md:px-12 first:pl-0 last:pr-0">
             {/* Image */}
-            <div className="w-full h-56 bg-brown-100 overflow-hidden">
+            <div className="w-full h-56 bg-olive-100 overflow-hidden">
               <img
                 src={service.image}
                 alt={service.title}
@@ -40,13 +40,13 @@ export default function ServicesPage() {
 
             {/* Content */}
             <div>
-              <h3 className="font-script text-4xl text-brown-800 mb-2">
+              <h3 className="font-script text-4xl text-olive-800 mb-2">
                 {service.title}
               </h3>
-              <p className="text-brown-700 text-sm leading-relaxed mb-6">
+              <p className="text-olive-700 text-sm leading-relaxed mb-6">
                 {service.description}
               </p>
-              <p className="font-serif text-5xl text-brown-800">
+              <p className="font-serif text-5xl text-olive-800">
                 {service.price}
               </p>
             </div>
@@ -55,11 +55,11 @@ export default function ServicesPage() {
       </div>
 
       {/* Additional Info */}
-      <div className="bg-brown-50 p-12 text-center">
-        <h2 className="text-3xl font-serif text-brown-800 mb-6">
+      <div className="bg-olive-50 p-12 text-center">
+        <h2 className="text-3xl font-serif text-olive-800 mb-6">
           Servicios Personalizados
         </h2>
-        <p className="text-brown-700 max-w-2xl mx-auto">
+        <p className="text-olive-700 max-w-2xl mx-auto">
           Ofrecemos diseño de espacios verdes, mantenimiento a domicilio y consultoría para empresas. 
           Contáctanos para opciones personalizadas según tus necesidades específicas.
         </p>
@@ -67,3 +67,4 @@ export default function ServicesPage() {
     </div>
   );
 }
+
