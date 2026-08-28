@@ -56,9 +56,15 @@ export default function AboutPage() {
 
       {/* Values Section */}
       <div>
-        <h2 className="text-4xl md:text-5xl font-serif text-olive-800 text-center mb-16">
+        <h2 className="text-4xl md:text-5xl font-serif text-olive-800 text-center mb-6">
           NUESTROS VALORES
         </h2>
+        {/* Separador decorativo */}
+        <div className="flex items-center gap-3 justify-center mb-10">
+          <span className="h-1 w-16 bg-salmon rounded"></span>
+          <span className="h-1 w-12 bg-lavanda rounded"></span>
+          <span className="h-1 w-16 bg-sage rounded"></span>
+        </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {[
@@ -75,7 +81,7 @@ export default function AboutPage() {
               desc: 'Comprometidos con prácticas ecológicas y responsables'
             }
           ].map((value, i) => (
-            <div key={i} className="bg-olive-800 text-cream p-8 min-h-56 flex flex-col justify-center">
+            <div key={i} className="bg-olive-600 text-cream p-8 min-h-56 flex flex-col justify-center">
               <h3 className="text-2xl font-serif mb-4">
                 {value.title}
               </h3>

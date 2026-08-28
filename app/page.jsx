@@ -45,7 +45,7 @@ export default function Home() {
             />
           </div>
         </div>
-        <div className="max-w-2xl mx-auto -mt-6 bg-olive-800 text-cream py-3">
+        <div className="max-w-2xl mx-auto -mt-6 bg-olive-600 text-cream py-3">
           <p className="text-xs tracking-widest">PRESENTADO POR: ANALÍA</p>
         </div>
 
@@ -72,8 +72,8 @@ export default function Home() {
           onClick={() => setCategoriaSeleccionada('todas')}
           className={`px-5 py-2 text-xs tracking-wide font-light transition-all ${
             categoriaSeleccionada === 'todas'
-              ? 'bg-olive-700 text-cream'
-              : 'border border-olive-300 text-olive-600 hover:border-olive-500 hover:text-olive-700'
+              ? 'bg-olive-600 text-cream'
+              : 'border border-olive-300 text-olive-600 hover:border-terracota hover:text-terracota'
           }`}
         >
           Todas
@@ -84,8 +84,8 @@ export default function Home() {
             onClick={() => setCategoriaSeleccionada(cat)}
             className={`px-5 py-2 text-xs tracking-wide font-light transition-all ${
               categoriaSeleccionada === cat
-                ? 'bg-olive-700 text-cream'
-                : 'border border-olive-300 text-olive-600 hover:border-olive-500 hover:text-olive-700'
+                ? 'bg-olive-600 text-cream'
+                : 'border border-olive-300 text-olive-600 hover:border-terracota hover:text-terracota'
             }`}
           >
             {getCategoriaLabel(cat)}
@@ -95,6 +95,13 @@ export default function Home() {
 
       {/* Plants Grid */}
       <section className="space-y-10">
+        {/* Separador decorativo */}
+        <div className="flex items-center gap-3 justify-center">
+          <span className="h-px flex-1 max-w-[80px] bg-salmon"></span>
+          <span className="h-px flex-1 max-w-[60px] bg-lavanda"></span>
+          <span className="h-px flex-1 max-w-[80px] bg-sage"></span>
+        </div>
+
         <h2 className="text-4xl font-serif text-olive-800 text-center">
           Nuestras Plantas ({plantasFiltradas.length})
         </h2>
@@ -141,7 +148,7 @@ export default function Home() {
               desc: 'Códigos interactivos para información instantánea sobre cuidados'
             }
           ].map((item, i) => (
-            <div key={i} className="bg-olive-800 text-cream p-8 min-h-56 flex flex-col justify-center">
+            <div key={i} className="bg-olive-600 text-cream p-8 min-h-56 flex flex-col justify-center">
               <h3 className="text-2xl font-serif mb-4">{item.title}</h3>
               <p className="text-sm leading-relaxed text-olive-200">{item.desc}</p>
             </div>
@@ -159,7 +166,7 @@ export default function Home() {
         </p>
         <Link
           href="/contact"
-          className="inline-block bg-olive-800 text-cream px-8 py-3 tracking-widest text-sm hover:bg-olive-700 transition-colors"
+          className="inline-block bg-terracota text-cream px-8 py-3 tracking-widest text-sm hover:bg-olive-600 transition-colors"
         >
           CONTACTAR
         </Link>

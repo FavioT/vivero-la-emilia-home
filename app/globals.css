@@ -18,7 +18,7 @@ body {
   font-family: 'Playfair Display', Georgia, serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  background-color: #F5F1E8;
+  background-color: #F0E6D2;
 }
 
 .font-script {
@@ -43,7 +43,7 @@ body {
 
 /* Estilos para línea de cuidados */
 .care-section {
-  @apply flex items-start gap-4 p-4 bg-white rounded-lg border-l-4 border-olive-700;
+  @apply flex items-start gap-4 p-4 bg-white rounded-lg border-l-4 border-olive-600;
 }
 
 .care-emoji {

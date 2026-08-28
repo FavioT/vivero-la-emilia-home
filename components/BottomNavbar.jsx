@@ -15,7 +15,7 @@ export default function BottomNavbar() {
   ];
 
   return (
-    <nav className="md:hidden fixed bottom-0 left-0 right-0 bg-olive-800 text-cream border-t-2 border-olive-700 z-50">
+    <nav className="md:hidden fixed bottom-0 left-0 right-0 bg-olive-600 text-cream border-t-2 border-olive-700 z-50">
       <div className="flex justify-around max-w-7xl mx-auto">
         {navItems.map((item) => {
           const isActive = pathname === item.href;
@@ -26,7 +26,7 @@ export default function BottomNavbar() {
               href={item.href}
               className={`flex-1 flex flex-col items-center justify-center py-3 px-2 text-xs tracking-widest transition-colors ${
                 isActive
-                  ? 'bg-olive-700 text-green-300'
+                  ? 'bg-olive-700 text-ocre'
                   : 'hover:bg-olive-700 text-cream'
               }`}
             >

@@ -21,7 +21,7 @@ export default function WorkshopCard({ workshop }) {
         {/* Status Badge */}
         {isFinished && (
           <div className="mb-3 inline-block">
-            <span className="inline-block bg-olive-500 text-cream px-3 py-1 text-xs font-semibold tracking-widest uppercase">
+            <span className="inline-block bg-olive-600 text-cream px-3 py-1 text-xs font-semibold tracking-widest uppercase">
               Taller Finalizado
             </span>
           </div>
@@ -41,7 +41,7 @@ export default function WorkshopCard({ workshop }) {
         {!isFinished ? (
           <Link
             href={workshop.enlace || '#'}
-            className="inline-block border-2 border-olive-500 text-olive-700 px-6 py-2 text-sm font-semibold hover:bg-olive-50 transition-colors text-center"
+            className="inline-block bg-terracota text-cream px-6 py-2 text-sm font-semibold hover:bg-olive-600 transition-colors text-center tracking-wide"
           >
             {workshop.cta}
           </Link>

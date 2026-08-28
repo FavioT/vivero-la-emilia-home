@@ -51,7 +51,7 @@ export default function TalleresPage() {
       </section>
 
       {/* Info Section */}
-      <section className="bg-olive-800 text-cream py-16 px-6">
+      <section className="bg-olive-600 text-cream py-16 px-6">
         <div className="max-w-4xl mx-auto space-y-6">
           <h2 className="text-4xl font-serif">¿Por qué asistir a nuestros talleres?</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
@@ -95,7 +95,7 @@ export default function TalleresPage() {
         </div>
         <a
           href="/contact"
-          className="inline-block bg-olive-800 text-cream px-8 py-3 tracking-widest text-sm font-semibold hover:bg-olive-700 transition-colors"
+          className="inline-block bg-terracota text-cream px-8 py-3 tracking-widest text-sm font-semibold hover:bg-olive-600 transition-colors"
         >
           CONTACTAR PARA MÁS INFO
         </a>

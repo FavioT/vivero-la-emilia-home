@@ -90,7 +90,7 @@ export default function ContactPage() {
                 key={i}
                 href={url}
                 aria-label={name}
-                className="w-14 h-14 flex items-center justify-center rounded-full border-2 border-olive-700 text-olive-700 hover:bg-olive-700 hover:text-cream transition-colors"
+                className="w-14 h-14 flex items-center justify-center rounded-full border-2 border-terracota text-terracota hover:bg-terracota hover:text-cream transition-colors"
               >
                 <Icon size={24} />
               </a>
@@ -100,7 +100,7 @@ export default function ContactPage() {
       </section>
 
       {/* Call to Action Section */}
-      <section className="bg-olive-800 text-cream py-16 px-8 rounded-lg text-center space-y-6">
+      <section className="bg-olive-600 text-cream py-16 px-8 rounded-lg text-center space-y-6">
         <h2 className="text-4xl font-serif">¿Tienes Preguntas?</h2>
         <p className="text-lg text-cream-dark max-w-2xl mx-auto">
           Nuestro equipo está aquí para ayudarte. No dudes en contactarnos por cualquiera de nuestros canales.
@@ -108,13 +108,13 @@ export default function ContactPage() {
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <a
             href="tel:+541234567890"
-            className="inline-block bg-cream text-olive-800 px-8 py-3 font-semibold hover:bg-olive-100 transition-colors"
+            className="inline-block bg-cream text-olive-600 px-8 py-3 font-semibold hover:bg-terracota hover:text-cream transition-colors"
           >
             LLAMAR AHORA
           </a>
           <a
             href="mailto:info@floreria.com"
-            className="inline-block border-2 border-cream text-cream px-8 py-3 font-semibold hover:bg-cream hover:text-olive-800 transition-colors"
+            className="inline-block border-2 border-cream text-cream px-8 py-3 font-semibold hover:bg-cream hover:text-olive-600 transition-colors"
           >
             ENVIAR EMAIL
           </a>

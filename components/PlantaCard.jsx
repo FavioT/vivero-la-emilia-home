@@ -42,7 +42,7 @@ export default function PlantaCard({ planta }) {
             <span className="text-lg font-serif text-olive-700 font-semibold">
               {formatPrice(planta.precio)}
             </span>
-            <span className="text-xs tracking-widest text-olive-700 hover:text-olive-900 transition-colors font-semibold">
+            <span className="text-xs tracking-widest text-terracota hover:text-olive-600 transition-colors font-semibold">
               VER →
             </span>
           </div>

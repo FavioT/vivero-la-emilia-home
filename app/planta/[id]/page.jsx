@@ -116,7 +116,7 @@ export default function PlantaPage({ params }) {
           <h2 className="font-serif text-4xl text-olive-800 tracking-wide mb-2">
             GUÍA DE CUIDADOS
           </h2>
-          <div className="w-24 h-px bg-olive-300 mx-auto"></div>
+          <div className="w-24 h-1 bg-terracota mx-auto rounded"></div>
         </div>
 
         {/* Grid: Cuidados + QR */}
@@ -191,7 +191,7 @@ export default function PlantaPage({ params }) {
       </div>
 
       {/* Sección de Información Extra */}
-      <div className="bg-olive-800 text-cream py-16 -mx-8 md:-mx-16 px-8 md:px-16">
+      <div className="bg-olive-600 text-cream py-16 -mx-8 md:-mx-16 px-8 md:px-16">
         <div className="max-w-4xl mx-auto">
           <h2 className="font-serif text-3xl tracking-wide mb-12 text-center">
             INFORMACIÓN ADICIONAL
@@ -199,21 +199,21 @@ export default function PlantaPage({ params }) {
           
           <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
             <div className="space-y-3">
-              <h4 className="text-xs tracking-widest uppercase text-green-300">Nivel de Cuidado</h4>
+              <h4 className="text-xs tracking-widest uppercase text-ocre">Nivel de Cuidado</h4>
               <p className="text-olive-200 leading-relaxed">
                 Perfecta para principiantes. Requiere atención básica y perdona errores ocasionales.
               </p>
             </div>
 
             <div className="space-y-3">
-              <h4 className="text-xs tracking-widest uppercase text-green-300">Ubicación Ideal</h4>
+              <h4 className="text-xs tracking-widest uppercase text-ocre">Ubicación Ideal</h4>
               <p className="text-olive-200 leading-relaxed">
                 Sala, dormitorio, oficina o baño con luz natural. Versátil y decorativa.
               </p>
             </div>
 
             <div className="space-y-3">
-              <h4 className="text-xs tracking-widest uppercase text-green-300">Beneficios</h4>
+              <h4 className="text-xs tracking-widest uppercase text-ocre">Beneficios</h4>
               <p className="text-olive-200 leading-relaxed">
                 Purifica el aire, reduce el estrés y añade vida a tu espacio interior.
               </p>
@@ -232,7 +232,7 @@ export default function PlantaPage({ params }) {
         </p>
         <Link
           href="/contact"
-          className="inline-block bg-olive-800 text-cream px-10 py-4 tracking-widest text-sm hover:bg-olive-700 transition-colors"
+          className="inline-block bg-terracota text-cream px-10 py-4 tracking-widest text-sm hover:bg-olive-600 transition-colors"
         >
           CONTACTAR
         </Link>
