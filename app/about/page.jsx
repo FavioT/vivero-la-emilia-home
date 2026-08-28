@@ -47,8 +47,8 @@ export default function AboutPage() {
 
         <div className="bg-olive-100 h-96 overflow-hidden">
           <img
-            src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=500&h=500&fit=crop"
-            alt="Plantas en vivero"
+            src="/vivero3.png"
+            alt="Vivero La Emilia"
             className="w-full h-full object-cover"
           />
         </div>

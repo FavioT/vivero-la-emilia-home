@@ -32,15 +32,15 @@ export default function Home() {
         <div className="max-w-2xl mx-auto grid grid-cols-2 gap-6">
           <div className="bg-olive-100 h-64 overflow-hidden">
             <img
-              src="https://picsum.photos/500/500?random=101"
-              alt="Planta destacada"
+              src="/vivero1.png"
+              alt="Vivero La Emilia"
               className="w-full h-full object-cover"
             />
           </div>
           <div className="bg-olive-100 h-64 overflow-hidden">
             <img
-              src="https://picsum.photos/500/500?random=102"
-              alt="Planta destacada"
+              src="/vivero4.png"
+              alt="Vivero La Emilia"
               className="w-full h-full object-cover"
             />
           </div>
