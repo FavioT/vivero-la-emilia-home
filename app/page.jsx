@@ -24,7 +24,7 @@ export default function Home() {
       <section className="text-center space-y-8">
         <div>
           <h1 className="text-5xl md:text-6xl font-serif text-olive-800 tracking-wide">
-            CATÁLOGO DE PLANTAS
+            CATÁLOGO DE PRODUCTOS
           </h1>
           <p className="font-script text-4xl md:text-5xl text-olive-600 mt-2">Nuestra colección</p>
         </div>
@@ -50,8 +50,7 @@ export default function Home() {
         </div>
 
         <p className="text-olive-700 text-lg max-w-3xl mx-auto leading-relaxed">
-          Descubre nuestra selección curada de plantas premium. Cada una viene con una guía completa de cuidado
-          y está acompañada de códigos QR para acceso inmediato a tutoriales y recomendaciones personalizadas.
+          Descubre nuestra selección completa de productos del vivero, aromas y deco para tu hogar.
         </p>
       </section>
 
@@ -59,7 +58,7 @@ export default function Home() {
       <div className="max-w-md mx-auto">
         <input
           type="text"
-          placeholder="Buscar planta..."
+          placeholder="Buscar producto..."
           value={searchTerm}
           onChange={(e) => setSearchTerm(e.target.value)}
           className="w-full px-6 py-3 border-b-2 border-olive-300 bg-transparent focus:outline-none focus:border-olive-700 transition-colors text-olive-700 placeholder-olive-400"
@@ -103,7 +102,7 @@ export default function Home() {
         </div>
 
         <h2 className="text-4xl font-serif text-olive-800 text-center">
-          Nuestras Plantas ({plantasFiltradas.length})
+          Nuestros Productos ({plantasFiltradas.length})
         </h2>
 
         {plantasFiltradas.length > 0 ? (
@@ -115,13 +114,13 @@ export default function Home() {
         ) : (
           <div className="text-center py-16 bg-olive-50">
             <p className="text-olive-600 text-xl mb-6">
-              No encontramos plantas con "{searchTerm}"
+              No encontramos productos con "{searchTerm}"
             </p>
             <button
               onClick={() => setSearchTerm('')}
               className="text-olive-700 hover:text-olive-900 font-semibold underline text-lg"
             >
-              Ver todas las plantas
+              Ver todos los productos
             </button>
           </div>
         )}
