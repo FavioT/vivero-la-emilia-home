@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import { useEffect } from 'react';
 import Link from 'next/link';
 import PlantaCard from '../components/PlantaCard';
 import { plantasMock, getCategorias, getCategoriaLabel } from '../lib/mockData';
@@ -8,6 +9,7 @@ import { plantasMock, getCategorias, getCategoriaLabel } from '../lib/mockData';
 export default function Home() {
   const [searchTerm, setSearchTerm] = useState('');
   const [categoriaSeleccionada, setCategoriaSeleccionada] = useState('todas');
+  const [visibleCount, setVisibleCount] = useState(12);
   const categorias = getCategorias();
 
   const plantasFiltradas = plantasMock.filter(planta => {
@@ -17,6 +19,12 @@ export default function Home() {
       planta.descripcion.toLowerCase().includes(searchTerm.toLowerCase());
     return coincidenCategoria && coincidenBusqueda;
   });
+  const plantasVisibles = plantasFiltradas.slice(0, visibleCount);
+  const hasMoreProducts = visibleCount < plantasFiltradas.length;
+
+  useEffect(() => {
+    setVisibleCount(12);
+  }, [searchTerm, categoriaSeleccionada]);
 
   return (
     <div className="space-y-24">
@@ -106,10 +114,23 @@ export default function Home() {
         </h2>
 
         {plantasFiltradas.length > 0 ? (
-          <div className="plants-grid">
-            {plantasFiltradas.map(planta => (
-              <PlantaCard key={planta.id} planta={planta} />
-            ))}
+          <div className="space-y-8">
+            <div className="plants-grid">
+              {plantasVisibles.map(planta => (
+                <PlantaCard key={planta.id} planta={planta} />
+              ))}
+            </div>
+            {hasMoreProducts && (
+              <div className="text-center">
+                <button
+                  type="button"
+                  onClick={() => setVisibleCount(prev => prev + 12)}
+                  className="inline-block bg-olive-600 text-cream px-8 py-3 tracking-widest text-sm hover:bg-terracota transition-colors"
+                >
+                  CARGAR MÁS PRODUCTOS
+                </button>
+              </div>
+            )}
           </div>
         ) : (
           <div className="text-center py-16 bg-olive-50">
