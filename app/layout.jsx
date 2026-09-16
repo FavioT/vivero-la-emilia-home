@@ -3,6 +3,7 @@ import Link from 'next/link';
 import WindowFrame from '../components/WindowFrame';
 import BottomNavbar from '../components/BottomNavbar';
 import { CartProvider } from '../components/CartProvider';
+import FloatingCartButton from '../components/FloatingCartButton';
 
 export const metadata = {
   title: 'Vivero La Emilia',
@@ -72,6 +73,7 @@ export default function RootLayout({ children }) {
           </div>
 
           <BottomNavbar />
+          <FloatingCartButton />
         </CartProvider>
       </body>
     </html>
