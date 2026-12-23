@@ -7,6 +7,7 @@ import { ShoppingCart } from 'lucide-react';
 import QRGenerator from '../../../components/QRGenerator';
 import { useCart } from '../../../components/CartProvider';
 import { formatPrice } from '../../../lib/cartUtils';
+import ColoresProducto from '../../../components/ColoresProducto';
 
 export default function PlantaPage({ params }) {
   const planta = getPlantaById(params.id);
@@ -85,6 +86,17 @@ export default function PlantaPage({ params }) {
               </p>
             </div>
           </div>
+
+          {(planta.colores_disponibles?.length > 0 || planta.colores?.length > 0) && (
+            <div>
+              <p className="text-xs tracking-widest text-olive-600 uppercase mb-3">Colores</p>
+              <ColoresProducto
+                disponibles={planta.colores_disponibles}
+                colores={planta.colores}
+                variant="detalle"
+              />
+            </div>
+          )}
 
           {/* Datos rápidos debajo del título */}
           <div className="border-t border-b border-olive-300 py-6 space-y-4">

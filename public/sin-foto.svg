@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <rect width="600" height="600" fill="#E0E6CE"/>
+  <g fill="none" stroke="#4A5D23" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M300 430 V300"/>
+    <path d="M300 320 C260 320 220 290 215 240 C260 235 300 265 300 320 Z"/>
+    <path d="M300 300 C340 300 380 270 385 220 C340 215 300 245 300 300 Z"/>
+  </g>
+  <text x="300" y="500" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#4A5D23">Foto próximamente</text>
+</svg>

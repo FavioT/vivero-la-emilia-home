@@ -1,16 +1,23 @@
 'use client';
 
-import { useRef, useEffect } from 'react';
+import { useRef, useEffect, useState } from 'react';
 import QR from 'qrcode';
 
 export default function QRGenerator({ plantaId, plantaNombre }) {
   const qrRef = useRef();
-  
-  const qrUrl = typeof window !== 'undefined' 
-    ? `${window.location.origin}/planta/${plantaId}`
-    : `https://tudominio.com/planta/${plantaId}`;
+  // El origen solo se conoce en el cliente: se toma después de montar para
+  // evitar diferencias de hidratación entre el HTML del servidor y el cliente.
+  const [origin, setOrigin] = useState('');
+
+  useEffect(() => {
+    setOrigin(window.location.origin);
+  }, []);
+
+  // El QR lleva a la vista solo de cuidados (sin precios ni compra).
+  const qrUrl = origin ? `${origin}/cuidados/${plantaId}` : '';
 
   const downloadQR = async () => {
+    if (!qrUrl) return;
     try {
       const canvas = await QR.toCanvas(qrRef.current, qrUrl, {
         width: 220,
@@ -33,7 +40,7 @@ export default function QRGenerator({ plantaId, plantaNombre }) {
 
   // Generate QR on mount
   useEffect(() => {
-    if (qrRef.current) {
+    if (qrRef.current && qrUrl) {
       QR.toCanvas(qrRef.current, qrUrl, {
         width: 220,
         margin: 1,

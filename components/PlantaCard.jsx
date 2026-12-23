@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { getCategoriaLabel } from '../lib/mockData';
 import { useCart } from './CartProvider';
 import { formatPrice } from '../lib/cartUtils';
+import ColoresProducto from './ColoresProducto';
 
 export default function PlantaCard({ planta }) {
   const { addItem } = useCart();
@@ -12,16 +13,23 @@ export default function PlantaCard({ planta }) {
   return (
     <div className="bg-cream hover:shadow-md transition-shadow overflow-hidden border border-olive-200 group">
       {/* Badge de categoría */}
-      <div className="relative w-full h-48 bg-olive-100 overflow-hidden">
+      <Link
+        href={`/planta/${planta.id}`}
+        className="relative block w-full h-48 bg-olive-100 overflow-hidden"
+      >
         <div className="absolute top-3 right-3 z-10 bg-cream/90 backdrop-blur-sm border border-olive-300 text-olive-700 px-3 py-1 text-xs font-light tracking-wide">
           {getCategoriaLabel(planta.categoria)}
         </div>
         <img
           src={planta.imagen_url}
           alt={planta.nombre}
+          onError={(e) => {
+            e.currentTarget.onerror = null;
+            e.currentTarget.src = '/sin-foto.svg';
+          }}
           className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
         />
-      </div>
+      </Link>
 
       {/* Contenido */}
       <div className="p-6">
@@ -34,6 +42,12 @@ export default function PlantaCard({ planta }) {
             {planta.descripcion}
           </p>
         </Link>
+
+        <ColoresProducto
+          disponibles={planta.colores_disponibles}
+          colores={planta.colores}
+          variant="card"
+        />
 
         {/* Precio y Call to Action */}
         <div className="mt-5 pt-4 border-t border-olive-200 space-y-4">
