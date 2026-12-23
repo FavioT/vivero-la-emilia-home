@@ -2,9 +2,11 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
+import { ShoppingCart, Mail } from 'lucide-react';
 import WindowFrame from './WindowFrame';
 import BottomNavbar from './BottomNavbar';
 import FloatingCartButton from './FloatingCartButton';
+import { useCart } from './CartProvider';
 
 // Rutas que se muestran sin el chrome de tienda (carrito, menú, botón flotante).
 // La vista de cuidados la abre el QR y no debe mostrar opciones de compra.
@@ -12,6 +14,7 @@ const RUTAS_SIN_CHROME = ['/cuidados'];
 
 export default function SiteChrome({ children }) {
   const pathname = usePathname() || '';
+  const { totalItems } = useCart();
   const sinChrome = RUTAS_SIN_CHROME.some((ruta) => pathname.startsWith(ruta));
 
   if (sinChrome) {
@@ -42,18 +45,27 @@ export default function SiteChrome({ children }) {
                 </Link>
               </nav>
 
-              <div className="flex items-center gap-3">
+              <div className="flex items-center gap-2">
                 <Link
                   href="/carrito"
-                  className="border border-cream px-6 py-2 text-xs tracking-widest hover:bg-terracota hover:border-terracota transition-colors"
+                  aria-label="Carrito"
+                  title="Carrito"
+                  className="relative w-11 h-11 flex items-center justify-center border border-cream hover:bg-terracota hover:border-terracota transition-colors"
                 >
-                  CARRITO
+                  <ShoppingCart className="w-5 h-5" />
+                  {totalItems > 0 && (
+                    <span className="absolute -top-2 -right-2 min-w-5 h-5 px-1 rounded-full bg-ocre text-olive-900 text-[10px] font-semibold flex items-center justify-center">
+                      {totalItems}
+                    </span>
+                  )}
                 </Link>
                 <Link
                   href="/contact"
-                  className="border border-cream px-6 py-2 text-xs tracking-widest hover:bg-terracota hover:border-terracota transition-colors"
+                  aria-label="Contacto"
+                  title="Contacto"
+                  className="w-11 h-11 flex items-center justify-center border border-cream hover:bg-terracota hover:border-terracota transition-colors"
                 >
-                  CONTACTO
+                  <Mail className="w-5 h-5" />
                 </Link>
               </div>
             </div>
